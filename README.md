@@ -9,14 +9,6 @@
 
 ---
 
-## 🧠 About Me
-
-- 📊 Interested in **Computer Science** and **Quantitative Finance**
-- 🤖 I am exploring **machine learning** as applied to financial data
-- 🔍 I'm curious by nature, and I like to dig deep into topics until I truly understand them
-
----
-
 ## 🛠️ Tech Stack
 
 ### Languages
