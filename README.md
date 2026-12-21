@@ -1,7 +1,7 @@
 <!-- Banner -->
 <div align="center">
 
-# Hi there👋
+# Welcome to my personal lab
 
 ### Enthusiastic about Computer Science, Quantitative Finance, Machine Learning and new techs, I'm always curious and eager to learn new stuff.
 
@@ -9,7 +9,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
